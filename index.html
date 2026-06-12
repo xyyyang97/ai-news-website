@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Pulse · AI新闻</title>
+    <meta name="description" content="面向创作者与从业者的 AI 新闻网站" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-dot" aria-hidden="true">A</span>
+          <div>
+            <p class="brand-title">AI Pulse</p>
+            <p class="brand-subtitle">AI 新闻快线 · 中文日报</p>
+          </div>
+        </div>
+        <div class="search-row">
+          <label for="search" class="sr-only">搜索 AI 新闻</label>
+          <input id="search" type="search" placeholder="搜索关键词（如: GPT、推理模型、开源）" />
+          <button id="searchBtn" type="button">查询</button>
+        </div>
+      </header>
+
+      <main class="layout-grid">
+        <aside class="sidebar" aria-label="新闻频道">
+          <section class="panel">
+            <h2>频道</h2>
+            <button type="button" class="category active" data-category="全部">全部</button>
+            <button type="button" class="category" data-category="模型">模型</button>
+            <button type="button" class="category" data-category="应用">应用</button>
+            <button type="button" class="category" data-category="产业">产业</button>
+            <button type="button" class="category" data-category="政策">政策</button>
+            <button type="button" class="category" data-category="研究">研究</button>
+          </section>
+
+          <section class="panel">
+            <h2>今日热词</h2>
+            <div class="tag-cloud">
+              <span>AI Agent</span>
+              <span>多模态</span>
+              <span>推理模型</span>
+              <span>RAG</span>
+              <span>开源模型</span>
+            </div>
+          </section>
+        </aside>
+
+        <section class="news-panel">
+          <section class="headline panel">
+            <p class="date-label">今日更新</p>
+            <h1>AI 新闻日报</h1>
+            <p>聚合当天可读性更高的 AI 技术、产品与产业动态，采用可快速阅读的短卡片结构。</p>
+            <div class="toolbar">
+              <button id="sortRecent" type="button" class="tab active">最新优先</button>
+              <button id="sortHot" type="button" class="tab">热度优先</button>
+            </div>
+          </section>
+
+          <section class="panel">
+            <div class="list-header">
+              <h2>新闻流</h2>
+              <span id="count" class="count"></span>
+            </div>
+            <div id="newsList" class="news-list"></div>
+          </section>
+        </section>
+
+        <aside class="rightrail" aria-label="要闻摘要">
+          <section class="panel">
+            <h2>24小时摘要</h2>
+            <p>本版持续刷新 06:00-22:00，每小时抓取行业公开动态并由编辑整理成 8 条要点。</p>
+            <ul class="summary-list">
+              <li>模型端：多模态、长上下文与工具调用能力继续提升。</li>
+              <li>产业端：AI 平台加速出海与企业级合规配套。</li>
+              <li>政策端：监管讨论聚焦生成内容标注与安全性评估。</li>
+            </ul>
+            <a href="#">查看详情</a>
+          </section>
+        </aside>
+      </main>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
